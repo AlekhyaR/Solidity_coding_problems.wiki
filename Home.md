@@ -11,3 +11,29 @@ Welcome to the Solidity_coding_problems wiki!
 * only from the account which deployed the smart contract.
 * 7. Pause the Smart contract, if owner is not withdrawing then pause the transaction
 * 8. Destroy the smart contract
+
+Mappings and Structs
+--------------------
+Mappings and structs in solidity => You can understand this concept in ruby as hash map example
+
+In ruby
+-------
+Declaring hash
+hash1 = {189901922901990290 => 2 } // in ruby 189901922901990290 -> address
+
+equivalent code in solidity 
+---------------------------
+mapping(address => uint) public payment;// in solidity
+
+In ruby
+-------
+{"a" => {b: "c", d: "e"}}
+
+equivalent code in solidity
+---------------------------
+struct Balance {
+  uint totalBalance;
+  uint numPayments;
+}
+
+mapping(address => Balance) public balanceReceived;
